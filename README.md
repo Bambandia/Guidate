@@ -1,9 +1,9 @@
-https://github.com/Bambandia/Guidate/tree/mainhttps://github.com/Bambandia/Guidate/actions
+
 GuidaTe 🚗
 
-La tua guida verso la patente B!
+La tua guida verso le patenti AM, B, C e D!
 
-GuidaTe è un’applicazione dedicata a chi vuole prepararsi all’esame teorico della patente B, esercitandosi con quiz e strumenti di studio.
+GuidaTe è un'applicazione dedicata a chi vuole prepararsi agli esami teorici delle patenti AM, B, C e D, con quiz e strumenti di studio.
 
 Funzionalità
 
@@ -22,9 +22,10 @@ Lingue
 * Italiano
 * Français
 * Wolof
+* spagnolo
+* inglese 
 
 Obiettivo
 
-Aiutare tutti a studiare, esercitarsi e prepararsi al meglio per la patente B.
-
+Aiutare tutti a studiare, esercitarsi e prepararsi al meglio per le patenti AM, B, C e D.
 GuidaTe – La tua guida verso la patente!
